@@ -8,7 +8,11 @@ TBD
 TBD
 
 ## Target Users
-TBD
+- University students
+- Teaching staff
+- Administration staff
 
 ## Benefits
-TBD
+- Saves time compared to phone or paper booking.
+- Prevents double bookings.
+- Available from any device, anytime.
