@@ -1,4 +1,4 @@
-# cloud-campus-ideas-team-Phantom
+
 # Cloud Campus Room Booking Idea
 
 ## Problem
