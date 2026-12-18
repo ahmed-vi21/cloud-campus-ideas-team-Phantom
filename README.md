@@ -1,19 +1,22 @@
 
 # Cloud Campus Room Booking Idea
 
-## Problem Statement
-Students often struggle to find current lecture slides, lab sheets, and reading summaries scattered across chat groups, email threads, and separate course pages. Without one organized cloud space, files easily become outdated or hard to locate right before exams and assignments.
+## Problem
+Students and staff often struggle to find and book free rooms for study groups, meetings and events. Bookings are usually handled by phone or paper, which causes double bookings and wasted time.
+Students are affected most, as they often have no easy way to find a free room.
 
 ## Proposed Idea
-* Provide one centralized cloud folder structure organized by semester, course code, and topic.
-* Keep clearly named versions of lecture notes, study guides, and session summaries in one place.
-* Use simple naming conventions and upload dates so students immediately see the latest material.
-* Allow course representatives or study leads to flag missing or outdated files for quick updates.
+- A simple cloud-based booking page where users can see which rooms are free.
+- Users select a room, date and time, and receive a confirmation.
+- Administrators can approve, change or cancel bookings.
+- All data is stored in the cloud so it is available from any device.
 
 ## Target Users
-Undergraduate and graduate students taking university courses, along with study-group leads or course coordinators sharing non-restricted study materials.
+* University students looking for study rooms or project meeting spaces.
+* Faculty members and student clubs organizing meetings or events.
+* Campus administrators managing room schedules and approvals.
 
 ## Benefits
-* **Faster access:** Students find lecture notes and study resources in one predictable location instead of searching old messages.
-* **Fewer version mix-ups:** Clear file naming and structure reduce confusion over which handout or summary is current.
-* **Easier peer collaboration:** Students can share structured study notes and track missing materials transparently.
+* **No Double Bookings:** Real-time room availability prevents scheduling conflicts caused by manual phone or paper requests.
+* **Saves Time:** Students and staff find and reserve an open room online in seconds instead of checking in person.
+* **Easy Cloud Access:** Booking records and schedules stay accessible from any device for users and administrators.
