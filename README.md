@@ -12,7 +12,11 @@ Students are affected most, as they often have no easy way to find a free room.
 - All data is stored in the cloud so it is available from any device.
 
 ## Target Users
-TBD
+* University students looking for study rooms or project meeting spaces.
+* Faculty members and student clubs organizing meetings or events.
+* Campus administrators managing room schedules and approvals.
 
 ## Benefits
-TBD
+* **No Double Bookings:** Real-time room availability prevents scheduling conflicts caused by manual phone or paper requests.
+* **Saves Time:** Students and staff find and reserve an open room online in seconds instead of checking in person.
+* **Easy Cloud Access:** Booking records and schedules stay accessible from any device for users and administrators.
